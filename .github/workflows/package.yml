@@ -1,0 +1,41 @@
+name: Verify skill package
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify archive matches the source
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+
+          root = "kenya-legal-compliance"
+          sources = {
+              f"{root}/SKILL.md": Path("SKILL.md"),
+              **{
+                  f"{root}/references/{name}": Path(name)
+                  for name in ("ai-compliance.md", "fintech-deep.md", "healthtech.md", "saas-apps.md")
+              },
+          }
+          with ZipFile("kenya-legal-compliance.skill") as package:
+              files = [entry.filename for entry in package.infolist() if not entry.is_dir()]
+              if sorted(files) != sorted(sources):
+                  raise SystemExit("Skill archive contents do not match the expected file list")
+              for name, source in sources.items():
+                  if package.read(name) != source.read_bytes():
+                      raise SystemExit(f"Skill archive copy of {source} differs from source")
+          PY

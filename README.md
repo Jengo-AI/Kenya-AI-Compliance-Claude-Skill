@@ -18,7 +18,7 @@ A Claude skill that gives AI assistants comprehensive knowledge of Kenyan laws a
 
 ```
 kenya-legal-compliance/
-├── SKILL.md                      ← Main skill (403 lines)
+├── SKILL.md                      ← Main skill
 └── references/
     ├── ai-compliance.md          ← AI Bill 2026 deep dive
     ├── fintech-deep.md           ← Fintech & CBK licensing guide
@@ -28,8 +28,11 @@ kenya-legal-compliance/
 
 ## Installation
 
-1. Download `kenya-legal-compliance.skill`
-2. Install via Claude Skills settings
+1. Download [kenya-legal-compliance.skill](kenya-legal-compliance.skill) from this repository.
+2. Upload the file in Claude Skills settings and enable the skill.
+3. Try a question such as “What data protection obligations apply to a Kenyan SaaS product collecting customer email addresses?”
+
+The archive contains the skill and its references. Review the editable source in [SKILL.md](SKILL.md), [AI compliance](ai-compliance.md), [fintech](fintech-deep.md), [healthtech](healthtech.md), and [SaaS applications](saas-apps.md).
 
 ## Who This Is For
 
