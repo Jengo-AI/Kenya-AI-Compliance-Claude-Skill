@@ -2,17 +2,23 @@
 
 A Claude skill that gives AI assistants comprehensive knowledge of Kenyan laws and regulations relevant to software developers, AI builders, fintech founders, and digital product creators.
 
-## What This Skill Covers
+## Installation
 
-| Domain | Laws Covered |
-|---|---|
-| **Data Protection** | Data Protection Act 2019, ODPC Regulations 2021 |
-| **AI Regulation** | AI Bill 2026 (Senate), National AI Strategy 2025–2030 |
-| **Cybersecurity** | Computer Misuse & Cybercrimes Act 2018 |
-| **Fintech** | CBK Digital Credit Providers Regulations 2022, NPSA, POCAMLA 2009 |
-| **Consumer Protection** | Consumer Protection Act 2012 |
-| **Healthtech** | ODPC Health Data Guidance Note, Health Act |
-| **General SaaS** | Business registration, privacy policies, terms of service |
+1. Download [kenya-legal-compliance.skill](kenya-legal-compliance.skill) from this repository.
+2. Upload the file in Claude Skills settings and enable the skill.
+3. Try a question such as “What data protection obligations apply to a Kenyan SaaS product collecting customer email addresses?”
+
+## Find a Reference
+
+| Domain | Laws Covered | Source |
+|---|---|---|
+| **Data Protection** | Data Protection Act 2019, ODPC Regulations 2021 | [Core skill](SKILL.md) |
+| **AI Regulation** | AI Bill 2026 (Senate), National AI Strategy 2025–2030 | [AI compliance](ai-compliance.md) |
+| **Cybersecurity** | Computer Misuse & Cybercrimes Act 2018 | [Core skill](SKILL.md) |
+| **Fintech** | CBK Digital Credit Providers Regulations 2022, NPSA, POCAMLA 2009 | [Fintech](fintech-deep.md) |
+| **Consumer Protection** | Consumer Protection Act 2012 | [Core skill](SKILL.md) |
+| **Healthtech** | ODPC Health Data Guidance Note, Health Act | [Healthtech](healthtech.md) |
+| **General SaaS** | Business registration, privacy policies, terms of service | [SaaS applications](saas-apps.md) |
 
 ## Skill Structure
 
@@ -25,14 +31,6 @@ kenya-legal-compliance/
     ├── healthtech.md             ← Healthtech & sensitive data
     └── saas-apps.md              ← General app compliance
 ```
-
-## Installation
-
-1. Download [kenya-legal-compliance.skill](kenya-legal-compliance.skill) from this repository.
-2. Upload the file in Claude Skills settings and enable the skill.
-3. Try a question such as “What data protection obligations apply to a Kenyan SaaS product collecting customer email addresses?”
-
-The archive contains the skill and its references. Review the editable source in [SKILL.md](SKILL.md), [AI compliance](ai-compliance.md), [fintech](fintech-deep.md), [healthtech](healthtech.md), and [SaaS applications](saas-apps.md).
 
 ## Who This Is For
 
